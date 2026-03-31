@@ -1,0 +1,190 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 70px;
+  }
+  h2 {
+    font-size: 65px;
+    line-height: 112%;
+    &.big {
+      font-size: 70px;
+    }
+  }
+  @include hero-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 65px;
+  }
+  h2 {
+    font-size: 60px;
+    &.big {
+      font-size: 65px;
+    }
+  }
+  h3 {
+    font-size: 30px;
+  }
+  p {
+    &.big {
+      font-size: 22px;
+      line-height: 100%;
+    }
+  }
+  .anchor {
+    top: -94.67px;
+  }
+  @include header-xlg-xxlg;
+  @include nav-xlg-xxlg;
+  @include hero-xlg-xxlg;
+  @include info-xlg-xxlg;
+  @include deploy-xlg-xxlg;
+  @include stats-xlg-xxlg;
+  @include products-xlg-xxlg;
+  @include tokens-xlg-xxlg;
+  @include revenue-xlg-xxlg;
+  @include footer-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h1 {
+    font-size: 60px;
+  }
+  p {
+    &.big {
+      font-size: 18px;
+    }
+  }
+  .anchor {
+    top: -86.67px;
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+  @include products-lg-xlg;
+  @include revenue-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h1 {
+    font-size: 55px;
+  }
+  h2 {
+    font-size: 56px;
+    &.big {
+      font-size: 60px;
+    }
+  }
+  h4 {
+    &.big {
+      font-size: 28px;
+      line-height: 38px;
+    }
+  }
+  body {
+    font-size: 16px;
+  }
+  .button {
+    &.secondary {
+      padding: 10px 20px;
+    }
+  }
+  @include hero-md-lg;
+  @include info-md-lg;
+  @include stats-md-lg;
+  @include products-md-lg;
+  @include tokens-md-lg;
+  @include revenue-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 50px;
+    b {
+      display: inline;
+      font-size: 115%;
+    }
+  }
+  h2 {
+    &.big {
+      font-size: 55px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 48px;
+    }
+  }
+  @include hero-sm-md;
+  @include info-sm-md;
+  @include deploy-sm-md;
+  @include products-sm-md;
+  @include revenue-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  @include hero-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    &.big {
+      font-size: 48px;
+    }
+  }
+  @include hero-xsm-sm;
+  @include tokens-xsm-sm;
+  @include footer-xsm-sm;
+}
+// 410px
+@include xxsm-xsm {
+  h1 {
+    font-size: 40px;
+  }
+  h2 {
+    font-size: 40px;
+    &.big {
+      font-size: 40px;
+    }
+  }
+  h3 {
+    &.big {
+      font-size: 40px;
+    }
+  }
+  .anchor {
+    top: -71.81px;
+  }
+  @include header-xxsm-xsm;
+  @include nav-xxsm-xsm;
+  @include info-xxsm-xsm;
+  @include deploy-xxsm-xsm;
+  @include stats-xxsm-xsm;
+  @include products-xxsm-xsm;
+  @include tokens-xxsm-xsm;
+  @include revenue-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}
